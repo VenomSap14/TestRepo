@@ -1,5 +1,4 @@
-$\Huge{\color{#eb6bff}{\textsf{Syntax}}}$
----
+# Syntax
 
 <table>
 <tr>
